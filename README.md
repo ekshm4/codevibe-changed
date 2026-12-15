@@ -475,3 +475,18 @@ Pause. Review. Own your code. Then let the hash speak.
 [Report a bug](https://github.com/waka-man/codevibe/issues) · [Discussions](https://github.com/waka-man/codevibe/discussions)
 
 </div>
+
+<!-- ACTIVITY:START -->
+_Updated automatically. Nothing outside these markers is touched._
+
+| Field | Value |
+| --- | --- |
+| Last checked | 2026-12-15T04:00:38+02:00 |
+| Primary language | TypeScript (plus JavaScript, Shell) |
+| Open issues | 0 |
+| Last human commit | 2026-10-13 |
+
+Recent checks:
+
+- 2026-12-15T04:00:38+02:00
+<!-- ACTIVITY:END -->
